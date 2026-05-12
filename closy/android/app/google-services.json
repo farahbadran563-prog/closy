@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1083697768387",
+    "project_id": "closy-4709b",
+    "storage_bucket": "closy-4709b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1083697768387:android:19e145804af3d713823f76",
+        "android_client_info": {
+          "package_name": "com.example.closy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxx_IgPbTPeE3pF2l7Ay7YTh8Iz3LtaNM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
